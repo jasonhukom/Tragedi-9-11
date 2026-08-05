@@ -64,6 +64,11 @@ li {
     color:white;
     box-shadow: black;
 }
+
+a {
+    color:bisque;
+}
+
 table {
     width: 900px;
     margin: 20px auto; /* Ketengah */
