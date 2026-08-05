@@ -56,7 +56,7 @@ li {
 }
 
 .poin-penting {
-    margin: 0 500px 0 500px;
+    margin: 0 500px;
 }
 
 .copyright {
@@ -112,6 +112,17 @@ form {
     box-sizing: border-box; /* Agar kotak tidak melewati batas saat diberi padding */
 }
 
+button {
+    width: 50%;
+    text-align: center;
+    background-color:#38BDF8;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
 input[type="submit"] {
     width: 100%;
     background-color: #e67e22;
@@ -133,4 +144,45 @@ footer {
     color:white;
     margin: 0;
     padding: 5px;
+}
+
+/* DARK MODE */ 
+
+.dark-mode {
+    background-color: #878d96;
+    color:#FFFFFF;
+}
+
+.dark-mode h1,.dark-mode h3 {
+    color:#38BDF8;
+}
+
+.dark-mode table {
+    width: 900px;
+    margin: 20px auto; /* Ketengah */
+    border-collapse: collapse; /* Menyatukan garis ganda */
+    background-color:rgb(0, 0, 0.2);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.dark-mode td,.dark-mode th {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid rgba(0,0,0,0.2);
+    border: 3px solid rgba(0,0,0,0.2);
+    background-color: #1E2229;
+    color: #FFFFFF;
+}
+
+.dark-mode th {
+    background-color:rgba(0,0,0,0.1);
+}
+
+.dark-mode tr:nth-child(even) {
+    background-color: #1E2229;
+}
+
+.dark-mode form {
+    color:black;
+    
 }

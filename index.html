@@ -7,11 +7,20 @@
     <title>Tragedi 9/11</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="halaman-utama">
     <!--HEADER-->
     <header>
-        <h2>Tragedi September 11 2001</h2>
-    </header>
+        <div class="">
+            <h2>Tragedi September 11 2001</h2>
+            <div>
+                <nav>
+                    <ul>
+                        <li><button type="button" id="tombol-tema">Ubah ke Mode Malam</button></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        </header>
     <!-- TITLE -->
     <div class="grid-pengenalan">
         <div class="kolom-foto">
@@ -54,7 +63,6 @@
             <li>Utama Peristiwa</li>
             <ul>
                 <li>2.977 Korban Jiwa Meninggal Dunia</li>
-                <li>2.977 Korban Jiwa Meninggal Dunia</li>
             </ul>
             <li>Respon Kebijakan & Keamanan Global</li>
             <ul>
@@ -63,7 +71,7 @@
         </ul>
     </ul>
 
-    <!-- TABLE -->
+        <!-- TABLE -->
     <h3>Ringkasan Umum Peristiwa 9/11</h3>
     <table border="1" cellpadding="5">
         <tr>
@@ -132,7 +140,7 @@
         <label for="rating">Berikan Penilaian untuk Situs ini:</label><br>
         <input type="number" id="rating" name="rating" min="1" max="10"><br><br>
 
-        <input type="submit" value="Submit" style="background-color: orange;">
+        <input type="submit" id="tombol-pesan" value="Submit" style="background-color: orange;"><br><br>
     </form>
 
     <!-- FOOTER -->
@@ -149,5 +157,6 @@
         </ul>
         <p class="copyright">© Jason Christopher Hukom 2026</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
