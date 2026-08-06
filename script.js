@@ -1,4 +1,4 @@
-console.log("Sistem Nusantara Travel Aktif!");
+console.log("Tragedi September 9 2001");
 // Membuat Variabel untuk menyimpan nama travel
 // let peristiwaKejadian = "Tragedi September 11 2001";
 // Memunculkan Pop-up Alert di layar
