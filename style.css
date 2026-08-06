@@ -16,6 +16,8 @@ header {
     z-index: 1000;
     padding:2px;
     color:white;
+    display:flex;
+    align-items: justify;
 }
 
 h1 {
@@ -38,6 +40,11 @@ ul {
 
 li {
     text-align: left;
+}
+
+.navbar {
+    display:justify;
+    align-items:left;
 }
 
 .grid-pengenalan {
@@ -113,12 +120,12 @@ form {
 }
 
 button {
-    width: 50%;
-    text-align: center;
+    width: auto;
+    text-align: right;
     background-color:#38BDF8;
     padding: 5px;
     border: none;
-    border-radius: 5px;
+    border-radius: 100px;
     font-size: 12px;
     cursor: pointer;
 }
@@ -153,6 +160,9 @@ footer {
     color:#FFFFFF;
 }
 
+.dark-mode header,.dark-mode footer {
+    background-color:#121212;
+}
 .dark-mode h1,.dark-mode h3 {
     color:#38BDF8;
 }
@@ -185,4 +195,8 @@ footer {
 .dark-mode form {
     color:black;
     
+}
+
+.dark-mode button {
+    background-color:#e67e22;
 }
